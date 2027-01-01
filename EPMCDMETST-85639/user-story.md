@@ -1,3 +1,6 @@
+Title: User story EPMCDMETST-85639
+Jira link: https://jiraeu.epam.com/browse/EPMCDMETST-85639
+Content:
 ### Summary
 Create a single static welcome page (welcome.html) that shows a centered blue heading.
 
