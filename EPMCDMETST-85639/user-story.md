@@ -1,5 +1,9 @@
 FILE 2
 welcome.html
+Title: User story EPMCDMETST-85639
+
+FILE 2
+welcome.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,6 +36,10 @@ welcome.html
   <h1>Welcome to our team</h1>
 </body>
 </html>
+
+Question: Do you approve this story?
+Type Yes to continue, or write what to change, or type stop.
+Your answer:
 
 Question: Do you approve this story?
 Type Yes to continue, or write what to change, or type stop.
