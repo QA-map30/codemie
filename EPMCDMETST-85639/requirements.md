@@ -1,5 +1,3 @@
-Title: Requirements for EPMCDMETST-85639
-Content:
 ## Changes applied (from feedback)
 - Applied suggested answers:
   - “Centered on the page” = centered both **horizontally and vertically** in the viewport.
