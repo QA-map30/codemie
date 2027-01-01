@@ -1,5 +1,3 @@
-Title: Design review for EPMCDMETST-85639
-Content:
 Result: APPROVED
 
 Short summary: The design covers every acceptance criterion: it creates exactly one file at `EPMCDMETST-85639/welcome.html`, shows only the H1 text “Welcome to our team”, styles it blue, centers it both horizontally and vertically using CSS, includes exactly two short manual test steps as an HTML comment, and includes no JavaScript and no buttons. It is clear enough to implement.
