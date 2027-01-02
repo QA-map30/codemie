@@ -1,4 +1,3 @@
-Content:
 # Architecture Design — EPMCDMETST-85639 — welcome.html static page
 
 ## Changes applied (per review feedback)
